@@ -6,17 +6,28 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
+    "seed": "ts-node ./scripts/loadDb.ts",
     "lint": "next lint"
   },
   "dependencies": {
+    "@ai-sdk/openai": "^2.0.22",
+    "@datastax/astra-db-ts": "^1.5.0",
+    "@langchain/community": "^0.3.50",
+    "@langchain/core": "^0.3.69",
+    "ai": "^4.0.0",
+    "dotenv": "^16.4.5",
+    "langchain": "^0.3.30",
+    "next": "15.4.6",
+    "openai": "^4.62.1",
+    "puppeteer": "^24.17.0",
     "react": "19.1.0",
     "react-dom": "19.1.0",
-    "next": "15.4.6"
+    "ts-node": "^10.9.2"
   },
   "devDependencies": {
-    "typescript": "^5",
     "@types/node": "^20",
     "@types/react": "^19",
-    "@types/react-dom": "^19"
+    "@types/react-dom": "^19",
+    "typescript": "^5"
   }
 }
